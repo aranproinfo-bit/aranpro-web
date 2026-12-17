@@ -411,7 +411,7 @@ export const AssemblyMinutesSubTab = ({ currentCommunity }) => {
                     </strong>
                     <span className="text-[10px] text-slate-600 block">Administrador General ARANPRO</span>
                     <span className="text-[10px] text-slate-500 font-mono">
-                      RUT: {companySettings?.adminRut || selectedMinute.adminRut} • RNAC N° {companySettings?.rnacNumber || '48.912'}
+                      RUT: {companySettings?.adminRut || selectedMinute.adminRut} • RNAC N° {companySettings?.rnacNumber || '2026121713'}
                     </span>
                   </div>
                 </div>

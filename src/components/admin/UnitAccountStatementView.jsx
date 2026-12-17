@@ -434,7 +434,7 @@ export const UnitAccountStatementView = ({
                 )}
                 <div className="border-t-2 border-[#0F3D2E] pt-1">
                   <p className="font-bold text-[10px] text-slate-900">{companySettings?.adminName || companySettings?.administratorName || 'John Andrés Arancibia Maureira'}</p>
-                  <p className="text-[9px] text-slate-600">Administrador Colegiado • Reg. RNAC Minvu N° {companySettings?.rnacNumber || '48.912'}</p>
+                  <p className="text-[9px] text-slate-600">Administrador Colegiado • Reg. RNAC Minvu N° {companySettings?.rnacNumber || '2026121713'}</p>
                 </div>
               </div>
             </div>

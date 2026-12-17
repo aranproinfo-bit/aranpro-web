@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useCommunity } from '../../context/CommunityContext';
 import { MauranLogo } from '../common/MauranLogo';
-import { CgaiBadge, AgacechBadge } from '../common/CredentialChip';
+import { RnacMinvuBadge, CgaiBadge, AgacechBadge } from '../common/CredentialChip';
 import { 
   Award, ShieldCheck, CheckCircle2, FileText, Download, 
   ExternalLink, Calendar, MapPin, Check, Briefcase, Wrench, 
@@ -14,6 +14,17 @@ export const AboutAndCertifications = () => {
 
   // Lista detallada de todas las certificaciones oficiales
   const certificationsList = [
+    {
+      id: 'cert-rnac-minvu-2026',
+      title: 'Certificado de Inscripción Vigente — RNAC MINVU',
+      institution: 'Ministerio de Vivienda y Urbanismo • Secretaría Ejecutiva de Condominios',
+      year: 'Diciembre 2026 (Vigente)',
+      badge: 'Habilitación Estatal Ley 21.442',
+      type: 'Inscripción Vigente A Título Oneroso • Folio 2026121713 (Timbre EBUB2ULUUUCLBEU)',
+      description: 'Acreditación oficial vigente en el Registro Nacional de Administradores de Condominios (RUT 16.012.871-2), sin sanciones registradas y curso acreditado por OTEC - Instituto Supra OTEC. Validable en www.minvu.cl.',
+      pdfUrl: '/certificaciones/certificado_rnac_minvu_vigente.pdf',
+      color: 'forest'
+    },
     {
       id: 'cert-diploma-2019',
       title: 'Administración de Edificios y Condominios',
@@ -100,7 +111,7 @@ export const AboutAndCertifications = () => {
 
               <div>
                 <span className="px-3 py-1 bg-[#0F3D2E]/30 text-[#D4B895] text-xs font-bold rounded-full border border-[#D4B895]/30 inline-block mb-1">
-                  Administrador desde 2019
+                  RNAC MINVU Vigente • Desde 2019
                 </span>
                 <h3 className="text-2xl font-black text-white tracking-tight">
                   John Andrés Arancibia M.
@@ -133,7 +144,7 @@ export const AboutAndCertifications = () => {
               </p>
 
               <p className="text-sm">
-                Soy socio activo del <strong>Colegio de Gestión y Administración Inmobiliaria (CGAI Chile, Registro Nº 13-563)</strong> y administrador acreditado por la <strong>Asociación Gremial de Administradores de Condominios de Chile (AGACECH)</strong>. Con <strong>ARANPRO</strong> llevamos a cada comunidad el principio fundamental de <em>"Comunidades bien gestionadas, mayor tranquilidad"</em>.
+                Cuento con <strong>Inscripción Vigente a Título Oneroso en el Registro Nacional de Administradores de Condominios del MINVU (Folio 2026121713 • Timbre EBUB2ULUUUCLBEU • RUT 16.012.871-2)</strong>, además de ser socio activo del <strong>Colegio de Gestión y Administración Inmobiliaria (CGAI Chile, Registro Nº 13-563)</strong> y administrador acreditado por <strong>AGACECH</strong>. Con <strong>ARANPRO</strong> llevamos a cada comunidad el principio fundamental de <em>"Comunidades bien gestionadas, mayor tranquilidad"</em>.
               </p>
 
               <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
@@ -166,18 +177,25 @@ export const AboutAndCertifications = () => {
         <div className="text-center space-y-2">
           <div className="inline-flex items-center space-x-2 px-3 py-1 bg-[#F5F4EF] border border-[#D4B895] rounded-full text-xs font-semibold text-[#0F3D2E]">
             <Award className="w-3.5 h-3.5 text-[#0F3D2E]" />
-            <span>Chips Gremiales Acreditados</span>
+            <span>Registro Estatal MINVU & Respaldo Gremial</span>
           </div>
           <h3 className="text-2xl sm:text-3xl font-black text-[#0F3D2E] tracking-tight">
-            Acreditaciones Gremiales Oficiales de Chile
+            Inscripción Oficial RNAC MINVU y Acreditaciones Gremiales
           </h3>
           <p className="text-sm text-[#4A4F4F] max-w-xl mx-auto">
-            Acreditado ante los colegios y asociaciones más prestigiosas del rubro inmobiliario en nuestro país.
+            Habilitado legalmente por el Ministerio de Vivienda y Urbanismo conforme a la Ley N° 21.442 y respaldado por las principales asociaciones gremiales de Chile.
           </p>
         </div>
 
-        {/* Los 2 Chips Modernos Digitales */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+        {/* Los 3 Chips Modernos Digitales: RNAC MINVU + CGAI + AGACECH */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+          <div className="flex flex-col items-center space-y-2">
+            <RnacMinvuBadge />
+            <span className="text-[11px] text-[#0F3D2E] font-bold">
+              Registro Nacional de Administradores de Condominios (MINVU)
+            </span>
+          </div>
+
           <div className="flex flex-col items-center space-y-2">
             <CgaiBadge />
             <span className="text-[11px] text-[#4A4F4F] font-medium">

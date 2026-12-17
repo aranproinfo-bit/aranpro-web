@@ -1420,7 +1420,7 @@ _Administración ARANPRO_`;
             <div style="border-top: 1.5px solid #0F3D2E; padding-top: 4px;">
               <strong>${companySettings?.adminName || companySettings?.administratorName || 'John Andrés Arancibia M.'}</strong><br/>
               <span>Administrador Titular • ${companySettings?.brandName || 'ARANPRO'}</span><br/>
-              <span style="font-size: 8px; color: #0F3D2E; font-weight: bold;">RNAC MINVU N° ${companySettings?.rnacNumber || '48.912'}</span>
+              <span style="font-size: 8px; color: #0F3D2E; font-weight: bold;">RNAC MINVU N° ${companySettings?.rnacNumber || '2026121713'}</span>
             </div>
           </div>
           <div>
@@ -1650,7 +1650,7 @@ _Administración ARANPRO_`;
       </div>
       <div class="sig-box">
         <strong>${companySettings?.adminName || companySettings?.administratorName || 'John Andrés Arancibia Maureira'}</strong><br/>
-        Administrador Titular • RNAC MINVU N° ${companySettings?.rnacNumber || '48.912'}<br/>
+        Administrador Titular • RNAC MINVU N° ${companySettings?.rnacNumber || '2026121713'}<br/>
         <span style="font-size: 8.5px; color: #64748b;">Firma y Timbre de Emisión Oficial</span>
       </div>
     </div>
@@ -12979,7 +12979,7 @@ _Administración ARANPRO_`;
                         {companySettings.adminName || companySettings.administratorName || 'John Andrés Arancibia M.'}
                       </div>
                       <div className="text-[9.5px] text-slate-600">Administrador de Copropiedad</div>
-                      <div className="text-[9px] text-[#0F3D2E] font-semibold">ARANPRO • RNAC MINVU N° {companySettings.rnacNumber || '48.912'}</div>
+                      <div className="text-[9px] text-[#0F3D2E] font-semibold">ARANPRO • RNAC MINVU N° {companySettings.rnacNumber || '2026121713'}</div>
                     </div>
                   </div>
 
@@ -14142,7 +14142,7 @@ _Administración ARANPRO_`;
                             RUT: {(companySettings?.adminRut && companySettings.adminRut !== '14.882.140-K') ? companySettings.adminRut : '16.012.871-2'}
                           </div>
                           <div className="text-[8.5px] font-bold text-[#0F3D2E]">
-                            RNAC MINVU N° {companySettings?.rnacNumber || '48.912'}
+                            RNAC MINVU N° {companySettings?.rnacNumber || '2026121713'}
                           </div>
                         </div>
                       </div>
@@ -16713,7 +16713,7 @@ _Administración ARANPRO_`;
                     {companySettings?.adminName || companySettings?.administratorName || 'John Andrés Arancibia Maureira'}
                   </div>
                   <div className="text-[10px] text-slate-500 font-mono">
-                    RUT: {(companySettings?.adminRut && companySettings.adminRut !== '14.882.140-K') ? companySettings.adminRut : '16.012.871-2'} • RNAC MINVU N° {companySettings?.rnacNumber || '48.912'}
+                    RUT: {(companySettings?.adminRut && companySettings.adminRut !== '14.882.140-K') ? companySettings.adminRut : '16.012.871-2'} • RNAC MINVU N° {companySettings?.rnacNumber || '2026121713'}
                   </div>
                   <div className="text-[10px] font-bold text-[#0F3D2E]">
                     Administrador Titular • {companySettings?.brandName || 'ARANPRO'}
@@ -16765,7 +16765,7 @@ _Administración ARANPRO_`;
                   </span>
                   <h3 className="text-base font-black text-slate-900 leading-tight">Comprobante Oficial de Pago</h3>
                   <p className="text-[11px] font-mono font-bold text-emerald-700">
-                    Folio: {activePaymentReceipt.receiptFolio || 'REC-OFICIAL'} • RNAC N° {companySettings?.rnacNumber || '48.912'}
+                    Folio: {activePaymentReceipt.receiptFolio || 'REC-OFICIAL'} • RNAC N° {companySettings?.rnacNumber || '2026121713'}
                   </p>
                 </div>
               </div>
@@ -16826,7 +16826,7 @@ _Administración ARANPRO_`;
                     {companySettings?.adminName || companySettings?.administratorName || 'John Andrés Arancibia Maureira'}
                   </span>
                   <span className="text-[9px] font-mono text-emerald-800 font-bold block">
-                    ✓ Recaudado y Validado • RNAC MINVU N° {companySettings?.rnacNumber || '48.912'}
+                    ✓ Recaudado y Validado • RNAC MINVU N° {companySettings?.rnacNumber || '2026121713'}
                   </span>
                 </div>
               </div>
@@ -16908,7 +16908,7 @@ _Administración ARANPRO_`;
                     </span>
                     <h3 className="text-base font-black text-slate-900 leading-tight">{currentCommunity.name}</h3>
                     <p className="text-[10.5px] text-slate-500 font-mono">
-                      RUT Comunidad: {currentCommunity.rut || bank.rut || '65.123.456-7'} • RNAC MINVU N° {companySettings?.rnacNumber || '48.912'}
+                      RUT Comunidad: {currentCommunity.rut || bank.rut || '65.123.456-7'} • RNAC MINVU N° {companySettings?.rnacNumber || '2026121713'}
                     </p>
                   </div>
                 </div>
@@ -17102,7 +17102,7 @@ _Administración ARANPRO_`;
                         {companySettings?.adminName || companySettings?.administratorName || 'John Andrés Arancibia M.'}
                       </span>
                       <span className="text-[8.5px] font-mono text-[#0F3D2E] font-bold block">
-                        RNAC MINVU N° {companySettings?.rnacNumber || '48.912'}
+                        RNAC MINVU N° {companySettings?.rnacNumber || '2026121713'}
                       </span>
                     </div>
                   </div>
@@ -17407,7 +17407,7 @@ _Administración ARANPRO_`;
                     </div>
                     <div className="text-right text-[10px] text-slate-500 font-mono">
                       <p>Fecha Emisión: {new Date().toLocaleDateString('es-CL', { year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit' })}</p>
-                      <p>Administrador: {companySettings.administratorName} • RNAC N° {companySettings?.rnacNumber || '48.912'}</p>
+                      <p>Administrador: {companySettings.administratorName} • RNAC N° {companySettings?.rnacNumber || '2026121713'}</p>
                     </div>
                   </div>
                 </div>

@@ -50,10 +50,16 @@ export const LandingPage = ({ onSelectCommunity, onOpenCertificates, setCurrentV
               
               {/* Badges de acreditación superior */}
               <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2">
-                <span className="inline-flex items-center space-x-1.5 px-3 py-1 rounded-full bg-[#0F3D2E] text-[#F5F4EF] text-xs font-bold shadow-2xs">
-                  <Award className="w-3.5 h-3.5 text-[#D4B895]" />
-                  <span>Trayectoria desde 2019</span>
-                </span>
+                <a
+                  href="/certificaciones/certificado_rnac_minvu_vigente.pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center space-x-1.5 px-3 py-1 rounded-full bg-[#0F3D2E] text-[#F5F4EF] text-xs font-bold shadow-2xs border border-[#D4B895]/50 hover:bg-[#0A291F] transition-colors"
+                  title="Ver Certificado Oficial RNAC MINVU"
+                >
+                  <ShieldCheck className="w-3.5 h-3.5 text-[#D4B895]" />
+                  <span>RNAC MINVU Vigente • Folio 2026121713</span>
+                </a>
                 <span className="inline-flex items-center space-x-1 px-3 py-1 rounded-full bg-[#D4B895]/25 border border-[#D4B895] text-[#0F3D2E] text-xs font-bold">
                   <span>CGAI Chile Socio N° 13-563</span>
                 </span>
@@ -81,7 +87,7 @@ export const LandingPage = ({ onSelectCommunity, onOpenCertificates, setCurrentV
               </div>
 
               <p className="text-base text-[#4A4F4F] max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-                Dirigido por <strong className="text-[#0F3D2E]">John Andrés Arancibia Maureira</strong>, administrador colegiado y acreditado desde 2019. Entregamos una gestión rigurosa conforme a la <strong className="text-[#0F3D2E]">Ley de Copropiedad Inmobiliaria N° 21.442</strong>, con respaldos y boletas reales visibles y una plataforma PWA propia incluida para tu comunidad.
+                Dirigido por <strong className="text-[#0F3D2E]">John Andrés Arancibia Maureira</strong> (RUT 16.012.871-2), administrador con <strong className="text-[#0F3D2E]">Inscripción Vigente a Título Oneroso en el Registro Nacional de Administradores de Condominios (RNAC MINVU • Folio 2026121713)</strong>, colegiado y con trayectoria desde 2019. Gestión rigurosa bajo la <strong className="text-[#0F3D2E]">Ley N° 21.442</strong>, con respaldos reales visibles y plataforma PWA propia incluida para tu comunidad.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
@@ -113,8 +119,8 @@ export const LandingPage = ({ onSelectCommunity, onOpenCertificates, setCurrentV
                   <div className="text-xs text-[#4A4F4F] font-medium">Respaldo Gremial</div>
                 </div>
                 <div>
-                  <div className="text-xl sm:text-2xl font-black text-[#0F3D2E]">Ley 21.442</div>
-                  <div className="text-xs text-[#4A4F4F] font-medium">Marco Jurídico</div>
+                  <div className="text-xl sm:text-2xl font-black text-[#0F3D2E]">RNAC MINVU</div>
+                  <div className="text-xs text-[#4A4F4F] font-medium">Inscripción Vigente Ley 21.442</div>
                 </div>
               </div>
 
@@ -133,9 +139,18 @@ export const LandingPage = ({ onSelectCommunity, onOpenCertificates, setCurrentV
                       John Andrés Arancibia Maureira
                     </span>
                     <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#0F3D2E] text-[#D4B895]">
-                      Verificado
+                      RNAC Vigente
                     </span>
                   </div>
+                  <a
+                    href="/certificaciones/certificado_rnac_minvu_vigente.pdf"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-2 inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-[11px] font-bold text-[#0F3D2E] transition-colors"
+                  >
+                    <ShieldCheck className="w-3.5 h-3.5 text-emerald-700" />
+                    <span>MINVU Folio 2026121713 • Ver Certificado Oficial</span>
+                  </a>
                 </div>
 
                 {/* Chips Oficiales CGAI & AGACECH */}

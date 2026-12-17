@@ -969,7 +969,7 @@ export const PitchMasterPanel = ({
                       <AranproOfficialSeal
                         size="sm"
                         companyRut={empresaForm.companyRut && !String(empresaForm.companyRut).includes('76.999.888') ? empresaForm.companyRut : ''}
-                        rnacNumber=""
+                        rnacNumber={empresaForm?.rnacNumber || '2026121713'}
                         showCaption={true}
                       />
                       <div className="text-[9px] text-slate-600 border-l border-slate-200 pl-3 space-y-0.5">

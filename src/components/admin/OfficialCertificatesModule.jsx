@@ -357,7 +357,7 @@ export const OfficialCertificatesModule = ({ currentCommunity }) => {
       aliquotPercent: certDataToSave.aliquotPercent || '6.250',
       debtBreakdown: certDataToSave.debtBreakdown,
       notes: certDataToSave.notes.trim(),
-      issuedBy: `${companySettings?.adminName || 'Administración ARANPRO'} (RNAC N° ${companySettings?.rnacNumber || '48.912'})`
+      issuedBy: `${companySettings?.adminName || 'Administración ARANPRO'} (RNAC N° ${companySettings?.rnacNumber || '2026121713'})`
     });
 
     setShowNewModal(false);
@@ -385,7 +385,7 @@ export const OfficialCertificatesModule = ({ currentCommunity }) => {
   // Propuesta 4: Generador y Copiado de Cláusula Notarial 1-Click
   const generateNotaryClause = (cert) => {
     const communityName = cert.communityName || currentCommunity?.name || 'Condominio';
-    const rnacNum = companySettings?.rnacNumber || '48.912';
+    const rnacNum = companySettings?.rnacNumber || '2026121713';
     const applicantName = cert.applicantName || 'el copropietario';
     const rut = formatRut(cert.rut);
     const unit = cert.unitNumber;
@@ -456,7 +456,7 @@ export const OfficialCertificatesModule = ({ currentCommunity }) => {
     }
 
     msg += `🌐 *Verificación Notarial:* https://portalnet.cl/verificar?folio=${cert.folio || cert.id}\n` +
-      `🏢 *Emitido por:* ${companySettings?.companyName || 'ARANPRO SpA'} (RNAC N° ${companySettings?.rnacNumber || '48.912'})\n\n` +
+      `🏢 *Emitido por:* ${companySettings?.companyName || 'ARANPRO SpA'} (RNAC N° ${companySettings?.rnacNumber || '2026121713'})\n\n` +
       `El documento cuenta con timbre digital y se encuentra debidamente validado para su presentación.`;
 
     const url = phoneClean ? `https://wa.me/${phoneClean}?text=${encodeURIComponent(msg)}` : `https://wa.me/?text=${encodeURIComponent(msg)}`;
@@ -852,7 +852,7 @@ export const OfficialCertificatesModule = ({ currentCommunity }) => {
                             <button
                               onClick={() => {
                                 updateCertificateStatus(cert.id, 'EMITIDO', {
-                                  issuedBy: `${companySettings?.adminName || 'Administración ARANPRO'} (RNAC N° 48.912)`
+                                  issuedBy: `${companySettings?.adminName || 'Administración ARANPRO'} (RNAC N° 2026121713)`
                                 });
                               }}
                               className="px-2.5 py-1.5 bg-[#0F3D2E] hover:bg-[#0A291F] text-white font-bold text-xs rounded-xl shadow-xs transition-all flex items-center gap-1"
@@ -1553,7 +1553,7 @@ export const OfficialCertificatesModule = ({ currentCommunity }) => {
                         RUT Administrador: {(companySettings?.adminRut && companySettings.adminRut !== '14.882.140-K') ? companySettings.adminRut : '16.012.871-2'}
                       </p>
                       <p className="text-[9px] text-[#0F3D2E] font-bold">
-                        Administrador Legal de la Copropiedad (RNAC Minvu N° {companySettings?.rnacNumber || '48.912'})
+                        Administrador Legal de la Copropiedad (RNAC Minvu N° {companySettings?.rnacNumber || '2026121713'})
                       </p>
                     </div>
                   </div>
@@ -1630,7 +1630,7 @@ export const OfficialCertificatesModule = ({ currentCommunity }) => {
                 Verificación de Fe Pública ARANPRO
               </h3>
               <p className="text-xs text-slate-500">
-                Conforme al Registro Nacional de Administradores de Condominios Minvu (RNAC N° {companySettings?.rnacNumber || '48.912'})
+                Conforme al Registro Nacional de Administradores de Condominios Minvu (RNAC N° {companySettings?.rnacNumber || '2026121713'})
               </p>
             </div>
 

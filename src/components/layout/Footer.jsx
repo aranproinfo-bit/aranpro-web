@@ -29,7 +29,7 @@ export const Footer = ({ setCurrentView, setSelectedCommunitySlug, onOpenCertifi
             </p>
 
             <p className="text-xs sm:text-sm text-[#F5F4EF]/85 max-w-sm leading-relaxed">
-              Gestión integral de comunidades y condominios dirigida por <strong>John Andrés Arancibia Maureira</strong>, acreditado por CGAI Chile (Socio N° 13-563) y AGACECH. Cumplimiento riguroso de la Ley N° 21.442 y plataforma web propia para cada comunidad.
+              Gestión integral de comunidades y condominios dirigida por <strong>John Andrés Arancibia Maureira</strong>, inscrito vigente en el <strong>Registro Nacional de Administradores MINVU (Folio 2026121713 • A Título Oneroso)</strong>, acreditado por CGAI Chile (Socio N° 13-563) y AGACECH.
             </p>
 
             <div className="pt-2 flex flex-wrap items-center gap-2 text-xs text-[#D4B895] bg-[#0A291F] border border-[#D4B895]/30 rounded-xl px-3.5 py-2 w-fit">

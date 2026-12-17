@@ -2121,7 +2121,7 @@ RUT: ______________________                 RUT: ______________________`;
                         <div className="border-t-2 border-[#0F3D2E] pt-1">
                           <strong>{companySettings?.adminName || companySettings?.administratorName || 'John Andrés Arancibia Maureira'}</strong><br />
                           <span className="text-[10px] text-slate-500">
-                            ARANPRO • RNAC MINVU N° {companySettings?.rnacNumber || '48.912'}
+                            ARANPRO • RNAC MINVU N° {companySettings?.rnacNumber || '2026121713'}
                           </span>
                         </div>
                       </div>

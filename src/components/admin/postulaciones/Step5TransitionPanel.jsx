@@ -1431,7 +1431,7 @@ Se faculta expresamente a don JOHN ANDRÉS ARANCIBIA MAUREIRA o al Presidente de
                   <AranproOfficialSeal
                     size="sm"
                     companyRut={companySettings?.companyRut && !String(companySettings.companyRut).includes('76.999.888') ? companySettings.companyRut : ''}
-                    rnacNumber=""
+                    rnacNumber={empresaForm?.rnacNumber || '2026121713'}
                     showCaption={true}
                   />
                   <div className="text-[9px] text-slate-600 border-l border-slate-200 pl-3 space-y-0.5">
@@ -1636,7 +1636,7 @@ Se faculta expresamente a don JOHN ANDRÉS ARANCIBIA MAUREIRA o al Presidente de
                 </div>
               </div>
 
-              <div className="pt-2 mt-3 border-t border-slate-200 flex items-center gap-3"><AranproOfficialSeal size="sm" companyRut={empresaForm.companyRut || ''} rnacNumber="" showCaption={true} /><div className="border-l border-slate-200 pl-3 text-[9px] text-slate-600"><p><strong>Contacto Directo:</strong> {phone}</p><p><strong>Correo:</strong> {email}</p><p><strong>Sitio Web:</strong> {website}</p></div></div><CanonicalPdfPageFooter website={website} label="Contrato de servicios" page={2} totalPages={2} city={city} />
+              <div className="pt-2 mt-3 border-t border-slate-200 flex items-center gap-3"><AranproOfficialSeal size="sm" companyRut={empresaForm.companyRut || ''} rnacNumber={empresaForm.rnacNumber || '2026121713'} showCaption={true} /><div className="border-l border-slate-200 pl-3 text-[9px] text-slate-600"><p><strong>Contacto Directo:</strong> {phone}</p><p><strong>Correo:</strong> {email}</p><p><strong>Sitio Web:</strong> {website}</p></div></div><CanonicalPdfPageFooter website={website} label="Contrato de servicios" page={2} totalPages={2} city={city} />
             </div>
           </div>
         </div>

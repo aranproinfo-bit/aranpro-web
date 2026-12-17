@@ -1291,7 +1291,7 @@ export const AgacechFeeCalculatorPanel = ({
               <AranproOfficialSeal
                 size="sm"
                 companyRut={empresaForm?.companyRut && !String(empresaForm.companyRut).includes('76.999.888') ? empresaForm.companyRut : ''}
-                rnacNumber=""
+                rnacNumber={empresaForm?.rnacNumber || '2026121713'}
               />
               <div className="text-center min-w-[240px]">
                 <div className="h-14 flex items-end justify-center pb-0.5 overflow-visible">

@@ -439,7 +439,7 @@ export const CommitteeMeetingsAndLogModule = ({
               </div>
               <div class="sig-line"></div>
               <div style="font-weight: bold; color: #0F172A; font-size: 10.5px;">${companySettings?.adminName || minute.adminName || 'John Andrés Arancibia Maureira'}</div>
-              <div style="color: #64748B; font-size: 9px; font-weight: 600;">Administrador Titular (RNAC N° ${companySettings?.rnacNumber || '48.912'})</div>
+              <div style="color: #64748B; font-size: 9px; font-weight: 600;">Administrador Titular (RNAC N° ${companySettings?.rnacNumber || '2026121713'})</div>
               <div style="font-family: monospace; font-size: 8.5px; color: #64748B;">RUT: ${(companySettings?.adminRut && companySettings.adminRut !== '14.882.140-K') ? companySettings.adminRut : '16.012.871-2'}</div>
             </td>
           </tr>
@@ -631,7 +631,7 @@ export const CommitteeMeetingsAndLogModule = ({
               </div>
               <div class="sig-line"></div>
               <div style="font-weight: bold; color: #0F172A; font-size: 11px;">${companySettings?.adminName || companySettings?.administratorName || 'John Andrés Arancibia Maureira'}</div>
-              <div style="color: #64748B; font-size: 9.5px;">Administrador Titular (RNAC N° ${companySettings?.rnacNumber || '48.912'})</div>
+              <div style="color: #64748B; font-size: 9.5px;">Administrador Titular (RNAC N° ${companySettings?.rnacNumber || '2026121713'})</div>
               <div style="font-size: 8.5px; color: #64748B;">Ejecución y Custodia Legal • ${brandName}</div>
             </td>
           </tr>
@@ -797,7 +797,7 @@ _Comité de Administración & Administración ARANPRO_`;
             <td class="sig-box">
               <div class="sig-line"></div>
               <strong>Administración ${brandName}</strong><br/>
-              <span>Administrador Titular (RNAC N° 48.912)</span>
+              <span>Administrador Titular (RNAC N° 2026121713)</span>
             </td>
             <td class="sig-box">
               <div class="sig-line"></div>
@@ -897,7 +897,7 @@ _Comité de Administración & Administración ARANPRO_`;
       { name: newMeetingForm.presidentName, role: 'Presidente del Comité', unit: 'Casa 1', rut: newMeetingForm.presidentRut, status: 'PRESENTE' },
       { name: newMeetingForm.secretaryName, role: 'Secretaria / Tesorera', unit: 'Casa 4', rut: newMeetingForm.secretaryRut, status: 'PRESENTE' },
       { name: 'Claudia Herrera Soto', role: 'Vocal Comité', unit: 'Casa 7', rut: '14.225.890-3', status: 'PRESENTE' },
-      { name: 'Administración ARANPRO', role: 'Administrador Titular (RNAC N° 48.912)', unit: 'Administración', rut: '76.999.888-1', status: 'PRESENTE' }
+      { name: 'Administración ARANPRO', role: 'Administrador Titular (RNAC N° 2026121713)', unit: 'Administración', rut: '76.999.888-1', status: 'PRESENTE' }
     ];
 
     addCommitteeMeeting(currentCommunity.id, {

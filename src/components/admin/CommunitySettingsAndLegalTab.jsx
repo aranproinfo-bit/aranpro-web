@@ -946,7 +946,7 @@ export const CommunitySettingsAndLegalTab = ({
             </div>
             <div className="text-xs text-slate-600 space-y-1 sm:text-right">
               <p><strong>Titular de derechos:</strong> ARANPRO Gestión Integral</p>
-              <p><strong>Registro Minvu:</strong> RNAC N° 48.912</p>
+              <p><strong>Registro Minvu:</strong> RNAC N° 2026121713</p>
               <p>
                 <strong>Sitio web oficial:</strong>{' '}
                 <a href="https://aranpro.cl" target="_blank" rel="noopener noreferrer" className="text-[#0F3D2E] font-bold hover:underline">

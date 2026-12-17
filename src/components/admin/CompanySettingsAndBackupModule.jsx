@@ -170,8 +170,8 @@ export const CompanySettingsAndBackupModule = ({
     adminName: companySettings?.adminName || 'John Andrés Arancibia Maureira',
     adminRut: (companySettings?.adminRut && companySettings.adminRut !== '14.882.140-K') ? companySettings.adminRut : '16.012.871-2',
     adminRole: companySettings?.adminRole || 'Administrador Titular & Representante Legal',
-    rnacNumber: (companySettings?.rnacNumber && companySettings.rnacNumber !== '48.912') ? companySettings.rnacNumber : '',
-    rnacCategory: companySettings?.rnacCategory || 'Persona Natural (En trámite Ley 21.442)',
+    rnacNumber: (companySettings?.rnacNumber && companySettings.rnacNumber !== '48.912' && !/tr[aá]mite|pn-27583/i.test(String(companySettings.rnacNumber))) ? companySettings.rnacNumber : '2026121713',
+    rnacCategory: (companySettings?.rnacCategory && !/tr[aá]mite/i.test(String(companySettings.rnacCategory))) ? companySettings.rnacCategory : 'Persona Natural • A Título Oneroso (Vigente)',
     // Perfil para licitaciones y cartas
     specialty: companySettings?.profileLicitacion?.specialty || 'Administración Integral de Condominios, Mantención Técnica e Infraestructura Edilicia',
     startYear: companySettings?.profileLicitacion?.startYear || '2019',
@@ -329,14 +329,14 @@ export const CompanySettingsAndBackupModule = ({
     const defaultAccreditationDocs = [
       {
         id: 'acc-1',
-        name: 'Comprobante de Inscripción Registro Nacional de Administradores (MINVU)',
+        name: 'Certificado de Inscripción Vigente — Registro Nacional de Administradores de Condominios (MINVU)',
         category: 'rnac',
-        issuer: 'Ministerio de Vivienda y Urbanismo (Minvu)',
-        folio: 'Ley N° 21.442 • En Trámite',
-        issueDate: '2026-10-31',
-        expiryDate: 'Pendiente emisión resolución',
-        status: 'En trámite ★★★',
-        notes: 'Solicitud de inscripción Persona Natural tramitada ante MINVU (Ley N° 21.442).',
+        issuer: 'Ministerio de Vivienda y Urbanismo (MINVU) • Secretaría Ejecutiva de Condominios',
+        folio: 'Folio 2026121713 • Timbre EBUB2ULUUUCLBEU',
+        issueDate: '2026-12-17',
+        expiryDate: 'Vigente • A Título Oneroso (Inscripción Dic. 2026)',
+        status: 'Vigente',
+        notes: 'Inscripción vigente en el Registro Nacional de Administradores de Condominios (RNAC MINVU) a Título Oneroso, RUT 16.012.871-2, sin sanciones registradas. Validable en www.minvu.cl (Folio 2026121713, Timbre EBUB2ULUUUCLBEU).',
         includeInDossier: true
       },
       {
@@ -917,7 +917,7 @@ export const CompanySettingsAndBackupModule = ({
                 Gestión Integral de Condominios • Ley N° 21.442
               </span>
               <span style="display: block; font-size: 10px; color: #cbd5e1; margin-top: 2px;">
-                Registro Nacional MINVU: En trámite (Sol. PN-27583)
+                Registro Nacional MINVU Vigente • Folio ${empresaForm.rnacNumber || '2026121713'} (A Título Oneroso)
               </span>
             </td>
             <td align="right" valign="middle">
@@ -1000,7 +1000,7 @@ export const CompanySettingsAndBackupModule = ({
                 ARANPRO Gestión Integral • RUT: ${adminRut}
               </span>
               <span style="font-size: 10.5px; color: #64748b; display: block; margin-top: 1px;">
-                Registro MINVU: En trámite (Sol. PN-27583) • Ley N° 21.442
+                RNAC MINVU Vigente • Folio ${empresaForm.rnacNumber || '2026121713'} • Timbre EBUB2ULUUUCLBEU
               </span>
             </td>
             <td valign="middle" align="right" style="border-left: 1px solid #cbd5e1; padding-left: 16px;">
@@ -1658,7 +1658,7 @@ export const CompanySettingsAndBackupModule = ({
           setAccreditationDocs(hydratedDocs);
           setCompanySettings((prev) => ({
             ...prev,
-            rnacNumber: (prev?.rnacNumber && prev.rnacNumber !== '48.912') ? prev.rnacNumber : '',
+            rnacNumber: (prev?.rnacNumber && prev.rnacNumber !== '48.912' && !/tr[aá]mite|pn-27583/i.test(String(prev.rnacNumber))) ? prev.rnacNumber : '2026121713',
             companyRut: (prev?.companyRut && !String(prev.companyRut).includes('76.999.888')) ? prev.companyRut : '',
             academicBackground: hydratedAcad,
             accreditationFiles: hydratedDocs
@@ -1778,10 +1778,10 @@ export const CompanySettingsAndBackupModule = ({
   const baseDocsDossier = [
     {
       id: 'acc-1',
-      name: 'Comprobante de Inscripción Registro Nacional de Administradores (MINVU)',
-      issuer: 'Ministerio de Vivienda y Urbanismo (Minvu)',
-      folio: 'Ley N° 21.442 • En Trámite',
-      status: 'En trámite ★★★'
+      name: 'Certificado de Inscripción Vigente — Registro Nacional de Administradores de Condominios (MINVU)',
+      issuer: 'Ministerio de Vivienda y Urbanismo (MINVU) • Secretaría Ejecutiva de Condominios',
+      folio: 'Folio 2026121713 • Timbre EBUB2ULUUUCLBEU',
+      status: 'Vigente'
     },
     {
       id: 'acc-2',
@@ -3051,7 +3051,7 @@ export const CompanySettingsAndBackupModule = ({
                       type="text"
                       value={empresaForm.rnacNumber}
                       onChange={(e) => setEmpresaForm({ ...empresaForm, rnacNumber: e.target.value })}
-                      placeholder="Ej: En trámite (Sol. PN-27583)"
+                      placeholder="Ej: 2026121713 (Folio Certificado RNAC Vigente)"
                       className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-mono font-bold text-[#0F3D2E] focus:outline-none focus:ring-2 focus:ring-[#0F3D2E]"
                     />
                   </div>

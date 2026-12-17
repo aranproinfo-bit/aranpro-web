@@ -526,7 +526,7 @@ export const ExpenseReportModal = ({
                     <div className="w-full border-t border-slate-700 pt-1 leading-tight">
                       <div className="font-black text-slate-900 text-[8.5px]">{companySettings?.adminName || 'ARANPRO GESTIÓN'}</div>
                       <div className="text-[7.5px] text-slate-600">Administrador de Copropiedad</div>
-                      <div className="text-[7px] font-mono text-slate-400">RNAC MINVU N° {companySettings?.rnacNumber || '48.912'}</div>
+                      <div className="text-[7px] font-mono text-slate-400">RNAC MINVU N° {companySettings?.rnacNumber || '2026121713'}</div>
                     </div>
                   </div>
                   <div className="flex flex-col items-center">
@@ -698,7 +698,7 @@ export const ExpenseReportModal = ({
                     </div>
                     <div className="w-full border-t border-slate-700 pt-1 leading-tight">
                       <div className="font-bold text-slate-900 text-[8.5px]">{companySettings?.adminName || 'ARANPRO GESTIÓN INMOBILIARIA'}</div>
-                      <div className="text-[7.5px] text-slate-600">Administrador • RNAC MINVU N° {companySettings?.rnacNumber || '48.912'}</div>
+                      <div className="text-[7.5px] text-slate-600">Administrador • RNAC MINVU N° {companySettings?.rnacNumber || '2026121713'}</div>
                     </div>
                   </div>
                   <div className="flex flex-col items-center">
@@ -869,7 +869,7 @@ export const ExpenseReportModal = ({
                     </div>
                     <div className="w-full border-t border-[#0F3D2E] pt-1 leading-tight">
                       <div className="font-bold text-[#0F3D2E] text-[8.5px]">{companySettings?.adminName || 'ARANPRO GESTIÓN INMOBILIARIA'}</div>
-                      <div className="text-[7.5px] text-slate-600">Administración Responsable • RNAC MINVU N° {companySettings?.rnacNumber || '48.912'}</div>
+                      <div className="text-[7.5px] text-slate-600">Administración Responsable • RNAC MINVU N° {companySettings?.rnacNumber || '2026121713'}</div>
                     </div>
                   </div>
                   <div className="flex flex-col items-center">

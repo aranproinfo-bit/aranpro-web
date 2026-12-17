@@ -850,7 +850,7 @@ export const initialCommunities = [
         rut: '76.999.888-1',
         category: 'Administración y Seguros',
         specialty: 'Administración Profesional de Condominios y Asesoría Legal',
-        contactPerson: 'John Arancibia (Registro MINVU N° 44.201)',
+        contactPerson: 'John Arancibia (RNAC MINVU Vigente • Folio 2026121713)',
         phone: '+56 9 1234 5678',
         emergencyPhone: '+56 9 1234 5678',
         email: 'contacto@aranpro.cl',
@@ -1104,7 +1104,10 @@ export const initialCompanySettings = {
   adminRut: '16.012.871-2',
   adminRole: 'Representante Legal y Administrador Titular',
   companyRut: '',
-  rnacNumber: '',
+  rnacNumber: '2026121713',
+  rnacCategory: 'Persona Natural • A Título Oneroso (Vigente)',
+  rnacTimbre: 'EBUB2ULUUUCLBEU',
+  rnacIssueDate: '2026-12-17',
   signatureDataUrl: '',
   title: 'Constructor Civil • Administrador Profesional de Condominios',
   experienceSince: '2019',
@@ -1168,6 +1171,11 @@ export const initialCompanySettings = {
 
 
 export const initialFaqs = [
+  {
+    category: 'Marco Legal & Normativo',
+    question: '¿ARANPRO cuenta con inscripción vigente en el Registro Nacional de Administradores de Condominios (RNAC) del MINVU?',
+    answer: 'Sí. Nuestro administrador titular, John Andrés Arancibia Maureira (RUT 16.012.871-2), cuenta con Certificado de Inscripción Vigente a Título Oneroso emitido por la Secretaría Ejecutiva de Condominios del Ministerio de Vivienda y Urbanismo (MINVU), Folio 2026121713 y Timbre Electrónico EBUB2ULUUUCLBEU, sin sanciones registradas y validable directamente en www.minvu.cl.'
+  },
   {
     category: 'Marco Legal & Normativo',
     question: '¿Qué es un condominio y cuál es el marco legal que lo rige en Chile?',

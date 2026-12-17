@@ -354,7 +354,7 @@ export const MuralAndComplaintsModule = ({
                 </div>
                 <div class="sig-line"></div>
                 <strong>${companySettings?.adminName || companySettings?.administratorName || `Administración ${brandName}`}</strong><br/>
-                <span style="font-size: 10px; color: #64748B;">Administrador Titular (RNAC N° ${companySettings?.rnacNumber || '48.912'})</span>
+                <span style="font-size: 10px; color: #64748B;">Administrador Titular (RNAC N° ${companySettings?.rnacNumber || '2026121713'})</span>
               </td>
               <td class="sig-td">
                 <div class="sig-line"></div>
@@ -558,7 +558,7 @@ _Administración ARANPRO • Gestión Integral de Condominios_`;
               </div>
               <div class="sig-line"></div>
               <strong>${companySettings?.adminName || companySettings?.administratorName || `Administración ${brandName}`}</strong><br/>
-              <span style="font-size: 9.5px; color: #64748B;">Administrador Titular (RNAC N° ${companySettings?.rnacNumber || '48.912'})</span>
+              <span style="font-size: 9.5px; color: #64748B;">Administrador Titular (RNAC N° ${companySettings?.rnacNumber || '2026121713'})</span>
             </td>
             <td class="sig-td">
               <div class="sig-line"></div>
